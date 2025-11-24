@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\prod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\prod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\using out.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\using out.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\mathtools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\mathtools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\using ref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\using ref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|c:\\users\\user\\onedrive\\documentos\\codeacademy\\c#lab4\\lab4\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE71B50-9615-47D6-8CE7-24DF569009F0}|lab4\\lab4.csproj|solutionrelative:lab4\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Prod.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Prod.cs",
+              "RelativeDocumentMoniker": "lab4\\Prod.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Prod.cs",
+              "RelativeToolTip": "lab4\\Prod.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAArwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:34:35.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Car.cs",
+              "RelativeDocumentMoniker": "lab4\\Car.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Car.cs",
+              "RelativeToolTip": "lab4\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:26:37.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Student.cs",
+              "RelativeDocumentMoniker": "lab4\\Student.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Student.cs",
+              "RelativeToolTip": "lab4\\Student.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:15:23.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Using out.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Using out.cs",
+              "RelativeDocumentMoniker": "lab4\\Using out.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Using out.cs",
+              "RelativeToolTip": "lab4\\Using out.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:10:26.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Using ref.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Using ref.cs",
+              "RelativeDocumentMoniker": "lab4\\Using ref.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Using ref.cs",
+              "RelativeToolTip": "lab4\\Using ref.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:58:08.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Product.cs",
+              "RelativeDocumentMoniker": "lab4\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Product.cs",
+              "RelativeToolTip": "lab4\\Product.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA0wCEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:27:24.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\User.cs",
+              "RelativeDocumentMoniker": "lab4\\User.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\User.cs",
+              "RelativeToolTip": "lab4\\User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:18:22.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MathTools.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\MathTools.cs",
+              "RelativeDocumentMoniker": "lab4\\MathTools.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\MathTools.cs",
+              "RelativeToolTip": "lab4\\MathTools.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:40:11.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Book.cs",
+              "RelativeDocumentMoniker": "lab4\\Book.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Book.cs",
+              "RelativeToolTip": "lab4\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:11:57.166Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "ca5a4b9a-f24a-4a4a-9cb4-a12555f55fba",
+        "Display": 0,
+        "X": 26,
+        "Y": 38,
+        "Width": 637,
+        "Height": 816,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Program.cs",
+              "RelativeDocumentMoniker": "lab4\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documentos\\codeacademy\\c#lab4\\lab4\\Program.cs",
+              "RelativeToolTip": "lab4\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:09:55.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
