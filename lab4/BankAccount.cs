@@ -9,20 +9,53 @@ namespace lab4
     internal class BankAccount
     {
         private int _balanced;
+        public decimal Balance
+        { get {return _balanced;} } 
 
         public void Deposite(int amount)
         {
+            //if (amount <= 0)
+            //{
+            //    Console.WriteLine("Mebleg 0 ola bilmez");
+            //    return;
+            //}
+            //_balanced += amount;
+
             if (amount <= 0)
             {
                 Console.WriteLine("Mebleg 0 ola bilmez");
                 return;
             }
             _balanced += amount;
+            Console.WriteLine($"Deposite {amount} Balance {Balance}");
         }
 
-        public int GetBalanced()
+        public void Witraw(decimal amount)
+
         {
-            return _balanced;
+            if (amount < 0)
+            {
+                Console.WriteLine("Invalid");
+                return;
+            }
+
+            if (amount > _balanced)
+            {
+                Console.WriteLine("Not enough balance");
+                return;
+            }
+            _balanced -= (int) amount;
+            Console.WriteLine($"Withdrawn: {amount}. Current balance: {_balanced}");
+
+
+
+
+
         }
+
+        //public int GetBalanced()
+        //{
+        //    return _balanced;
+        //}
     }
 }

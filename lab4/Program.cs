@@ -11,10 +11,10 @@
             //Console.WriteLine(student.Name);
             //Console.WriteLine(student.Age);
 
-            //BankAccount account = new BankAccount();
+            BankAccount account = new BankAccount();
 
             //account.Deposite(100);
-            //account.Deposite(-50);
+            //account.Witraw(50);
             //Console.WriteLine("Balans: " + account.GetBalanced());
 
             //MathTools Tools = new MathTools();
@@ -50,7 +50,7 @@
             //var n = int.Parse(Console.ReadLine());
             //us.Increase(ref n);
             //Console.WriteLine(n);
-            
+
             //Student student = new Student();
 
             //student.Name = Console.ReadLine();
@@ -62,10 +62,22 @@
             //car.MaxSpeed = int.Parse(Console.ReadLine());
             //car.Details();
 
-            Prod prod = new Prod();
-            prod.Price =int.Parse(Console.ReadLine());
-            prod.Price = int.Parse(Console.ReadLine());
+            //Prod prod = new Prod();
+            //prod.Price =int.Parse(Console.ReadLine());
+            //prod.Price = int.Parse(Console.ReadLine());
 
+            //var phone = new Phone("Iphone 17 Pro",50);
+            //phone.DeckraseBatt(10);
+
+            //Employee emp = new Employee();
+            //emp.Name = "Brus";
+            //emp.Position = "Developer";
+            //emp.SetSalary(3500);
+
+            //Rectangle rec = new Rectangle();
+            //rec.SetWidth(10);
+            //rec.SetHeight(5);
+            //Console.WriteLine("Area: " + rec.GetArea());
         }
     }
 }
